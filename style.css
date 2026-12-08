@@ -300,9 +300,15 @@ img { -webkit-user-drag: none; }
 .v-perf::after { right: -11px; clip-path: inset(0 50% 0 0); }
 .taunt { min-height: 22px; font-family: var(--serif); font-style: italic; font-size: 16px; color: var(--gold-hi); }
 .trap-actions { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-.ad-page .link-btn { color: rgba(242,236,225,.7); }
+.ad-page .link-btn {
+  font-family: var(--sans); font-size: 13px; font-weight: 600;
+  letter-spacing: .16em; text-transform: uppercase; text-decoration: none;
+  color: var(--cream); border: 1.5px solid rgba(242,236,225,.75);
+  padding: 15px 24px; transition: background .2s, color .2s;
+}
+.ad-page .link-btn:hover { background: var(--cream); color: var(--ink); }
 #btnTake { transition: left .18s var(--ease), top .18s var(--ease); }
-#btnTake.loose { position: fixed; z-index: 50; }
+#btnTake.loose { position: absolute; z-index: 50; }
 .fineprint { font-size: 10.5px; line-height: 1.5; color: rgba(242,236,225,.42); max-width: 300px; }
 
 .modal { position: fixed; inset: 0; z-index: 60; display: flex; align-items: center; justify-content: center; padding: 24px; background: rgba(10,9,8,.7); backdrop-filter: blur(3px); animation: pageIn .3s; }

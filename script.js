@@ -264,13 +264,10 @@ function dodge() {
   const box = page.getBoundingClientRect();
   const r = take.getBoundingClientRect();
   const pad = 16;
-  const topPad = 58;
-  const visW = Math.min(box.width, innerWidth);
-  const visH = Math.min(box.height, innerHeight);
   const minX = pad;
-  const maxX = Math.max(minX, visW - r.width - pad);
-  const minY = topPad;
-  const maxY = Math.max(minY, visH - r.height - pad);
+  const maxX = Math.max(minX, box.width - r.width - pad);
+  const minY = Math.max(58, -box.top + pad);
+  const maxY = Math.max(minY, Math.min(box.height, -box.top + innerHeight) - r.height - pad);
   const curX = r.left - box.left;
   const curY = r.top - box.top;
 
