@@ -250,27 +250,39 @@ PHOTOS.forEach((p, i) => {
 $("btnToTrap").onclick = () => { sfxBoop(); show("s3"); };
 
 /* ================== MÀN 3: BẪY 500K ================== */
-let dodges = 0;
+let dodges = 0, lastDodge = 0;
 const take = $("btnTake");
 function dodge() {
+  const now = performance.now();
+  if (now - lastDodge < 120) return;
+  lastDodge = now;
+
   const page = take.closest(".page");
+  if (take.parentElement !== page) page.appendChild(take);
+  take.classList.add("loose");
+
   const box = page.getBoundingClientRect();
   const r = take.getBoundingClientRect();
-  take.classList.add("loose");
-  const pad = 20;
-  const topPad = 60;
-  const maxX = Math.max(pad, box.width - r.width - pad);
-  const maxY = Math.max(topPad, box.height - r.height - pad);
+  const pad = 16;
+  const topPad = 58;
+  const visW = Math.min(box.width, innerWidth);
+  const visH = Math.min(box.height, innerHeight);
+  const minX = pad;
+  const maxX = Math.max(minX, visW - r.width - pad);
+  const minY = topPad;
+  const maxY = Math.max(minY, visH - r.height - pad);
   const curX = r.left - box.left;
   const curY = r.top - box.top;
+
   let x, y, tries = 0;
   do {
-    x = pad + Math.random() * (maxX - pad);
-    y = topPad + Math.random() * (maxY - topPad);
+    x = minX + Math.random() * (maxX - minX);
+    y = minY + Math.random() * (maxY - minY);
     tries++;
-  } while (tries < 12 && Math.hypot(x - curX, y - curY) < 90);
-  take.style.left = x + "px";
-  take.style.top = y + "px";
+  } while (tries < 12 && Math.hypot(x - curX, y - curY) < 80);
+
+  take.style.left = Math.round(x) + "px";
+  take.style.top = Math.round(y) + "px";
   $("taunt").textContent = TAUNTS[dodges % TAUNTS.length];
   dodges++;
   sfxBoop(); vibrate(20);
