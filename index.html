@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>TÂM NHƯ — Số 20</title>
+  <meta property="og:title" content="TÂM NHƯ — Số đặc biệt 20" />
+  <meta property="og:description" content="Ấn phẩm giới hạn. Chỉ phát hành 1 bản." />
+  <meta name="theme-color" content="#0e0d0c" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,800;0,900;1,400;1,600;1,800&family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="confetti"></canvas>
+  <div id="flash"></div>
+  <div class="grain"></div>
+
+  <!-- ============ BÌA ============ -->
+  <section class="screen active" id="s0">
+    <div class="page cover">
+      <img class="cover-img" src="images/anh5.jpg" alt="Tâm Như" />
+      <div class="cover-shade"></div>
+
+      <div class="cover-top">
+        <div class="cover-strip"><span>Số đặc biệt</span><span>Tháng 12 · 2026</span><span>Nº 20</span></div>
+        <h1 class="masthead">TÂM NHƯ</h1>
+        <div class="cover-tagline">Tạp chí dành riêng cho một người</div>
+      </div>
+
+      <div class="cover-age">
+        <span class="age-num">20</span>
+        <span class="age-txt">tuổi<br /><em>bản giới hạn</em></span>
+      </div>
+
+      <div class="cover-lines">
+        <div class="cl">
+          <span class="cl-tag">Độc quyền</span>
+          <p>20 năm cuộc đời<br /><b>và vẫn chưa giàu</b></p>
+        </div>
+        <div class="cl">
+          <span class="cl-tag">Phong cách</span>
+          <p>Bí quyết pose chuẩn idol<br />trong <b>5 giây</b></p>
+        </div>
+      </div>
+
+      <div class="cover-bottom">
+        <h2 class="cover-headline">Cô ấy đã<br /><em>hai mươi.</em></h2>
+        <div class="cover-foot">
+          <div class="barcode-wrap">
+            <div class="barcode"></div>
+            <span>8 936020 122026</span>
+          </div>
+          <div class="price">20.000₫</div>
+        </div>
+        <button class="btn btn-light" id="btnOpen">Mở số này <span class="arr">→</span></button>
+        <p class="sound-note">Bật âm thanh để trải nghiệm trọn vẹn</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRANG 02: THỔI NẾN ============ -->
+  <section class="screen" id="s1">
+    <div class="page night" id="cakePage">
+      <div class="runhead"><span>Tâm Như</span><span>Nghi lễ · 02</span></div>
+      <div class="room-glow"></div>
+
+      <div class="cake-head" id="cakeHead">
+        <p class="kicker" id="cakeHint">Chương I — Nghi lễ</p>
+        <h2 class="h-display light">Thổi nến<span class="red">.</span></h2>
+        <p class="deck light" id="cakeLead">Ước gì thì ước. Rồi thổi một hơi cho dứt khoát.</p>
+      </div>
+
+      <div class="cake-stage">
+        <div class="cake">
+          <div class="candles" id="candles"></div>
+          <div class="tier t2"><span class="drip"></span></div>
+          <div class="tier t1"><span class="drip"></span><span class="age-plaque">20</span></div>
+          <div class="stand"></div>
+        </div>
+      </div>
+
+      <div class="cake-actions" id="cakeActions">
+        <button class="btn btn-ghost-light" id="btnMic">Thổi vào micro</button>
+        <p class="hint light">hoặc chạm vào từng ngọn nến</p>
+      </div>
+
+      <div class="celebrate hidden" id="celebrate">
+        <p class="kicker">Happy Birthday</p>
+        <h1 class="h-hero">Tâm<br /><em>Như</em><span class="red">.</span></h1>
+        <p class="deck">Chính thức bước sang tuổi hai mươi.<br />Tòa soạn xin chúc mừng.</p>
+        <button class="btn" id="btnToPhotos">Lật trang <span class="arr">→</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRANG 04: PHÓNG SỰ ẢNH ============ -->
+  <section class="screen" id="s2">
+    <div class="page cream scroll-page">
+      <div class="runhead dark"><span>Tâm Như</span><span>Phóng sự · 04</span></div>
+
+      <header class="feature-head">
+        <p class="kicker">Chương II — Phóng sự ảnh</p>
+        <h2 class="h-display">Hồ sơ<br /><em>bằng chứng</em></h2>
+        <div class="byline"><span>Ảnh: tư liệu riêng</span><span>5 hiện vật</span></div>
+        <p class="lede"><span class="dropcap">S</span>au nhiều năm theo dõi, tòa soạn đã thu thập được năm bằng chứng không thể chối cãi về đối tượng. Chạm vào từng tấm ảnh để đọc hồ sơ phía sau.</p>
+      </header>
+
+      <div class="gallery" id="gallery"></div>
+
+      <div class="end-mark">■</div>
+      <button class="btn" id="btnToTrap">Trang tiếp: Quà tặng <span class="arr">→</span></button>
+      <div class="spacer"></div>
+    </div>
+  </section>
+
+  <!-- ============ TRANG 06: QUẢNG CÁO 500K ============ -->
+  <section class="screen" id="s3">
+    <div class="page ad-page">
+      <div class="runhead"><span>Quảng cáo</span><span>06</span></div>
+
+      <div class="ad-inner">
+        <p class="kicker gold">Ưu đãi độc quyền dành cho độc giả</p>
+        <div class="voucher">
+          <div class="v-top">
+            <span>Lì xì sinh nhật</span>
+            <span>Nº 0020</span>
+          </div>
+          <div class="v-amount"><span class="v-num">500.000</span><span class="v-cur">₫</span></div>
+          <div class="v-meta">
+            <div><small>Người nhận</small><b>Tâm Như</b></div>
+            <div><small>Hiệu lực</small><b>Ngay bây giờ</b></div>
+          </div>
+          <div class="v-perf"></div>
+          <p class="taunt" id="taunt">&nbsp;</p>
+          <div class="trap-actions">
+            <button class="btn btn-gold" id="btnTake">Nhận ngay</button>
+            <button class="link-btn" id="btnRefuse">Chê</button>
+          </div>
+        </div>
+        <p class="fineprint">* Điều kiện áp dụng: phải bấm trúng nút. Tòa soạn không chịu trách nhiệm nếu nút bỏ chạy.</p>
+      </div>
+    </div>
+
+    <div class="modal hidden" id="trollModal">
+      <div class="modal-box">
+        <p class="kicker">Đính chính</p>
+        <h3 class="h-display sm">Đùa đó<span class="red">.</span></h3>
+        <p>Làm gì có 500K.<br />Quà thật là <b>một cái ôm tinh thần</b>.<br />Cấm chê.</p>
+        <button class="btn" id="btnTrollNext">Ờ, đọc tiếp <span class="arr">→</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRANG 07: TIN NÓNG ============ -->
+  <section class="screen" id="s4a">
+    <div class="page alarm">
+      <div class="runhead"><span>Tin nóng</span><span>07</span></div>
+      <div class="alarm-inner">
+        <p class="live"><span class="dot-live"></span>Cảnh báo hệ thống</p>
+        <h2 class="alarm-title">Già thêm<br />1 tuổi<span class="blinkdot">.</span></h2>
+        <p class="alarm-text">Hệ thống phát hiện <b>Tâm Như</b> vừa bước sang tuổi mới. Bộ nhớ thanh xuân sắp đầy, cần xử lý ngay.</p>
+        <dl class="alarm-stats">
+          <div><dt>Tuổi</dt><dd>19 → 20</dd></div>
+          <div><dt>Thanh xuân còn lại</dt><dd>12%</dd></div>
+          <div><dt>Mức độ</dt><dd>Nghiêm trọng</dd></div>
+        </dl>
+        <div class="youth-bar"><span></span></div>
+        <button class="btn btn-invert" id="btnRenew">Gia hạn thanh xuân — miễn phí</button>
+      </div>
+      <div class="ticker"><div class="ticker-track">TIN NÓNG · TÂM NHƯ CHÍNH THỨC 20 TUỔI · CHUYÊN GIA KHUYÊN BÌNH TĨNH · KHÔNG CÓ THUỐC CHỮA · TIN NÓNG · TÂM NHƯ CHÍNH THỨC 20 TUỔI · CHUYÊN GIA KHUYÊN BÌNH TĨNH · KHÔNG CÓ THUỐC CHỮA ·&nbsp;</div></div>
+    </div>
+  </section>
+
+  <!-- ============ TRANG 08: TRƯỚC & SAU ============ -->
+  <section class="screen" id="s4b">
+    <div class="page night scroll-page">
+      <div class="runhead"><span>Làm đẹp</span><span>08</span></div>
+      <header class="beauty-head">
+        <p class="kicker" id="scanLabel">Chương III — Làm đẹp</p>
+        <h2 class="h-display light" id="scanTitle">Trước <em>&amp;</em> Sau</h2>
+        <p class="deck light">Công nghệ gia hạn thanh xuân độc quyền của tòa soạn.</p>
+      </header>
+
+      <div class="scan-frame" id="scanFrame">
+        <img src="images/anh6.png" id="imgBefore" alt="Trước" />
+        <img src="images/anh7.png" id="imgAfter" alt="Sau" />
+        <div class="laser" id="laser"></div>
+        <div class="corner tl"></div><div class="corner tr"></div>
+        <div class="corner bl"></div><div class="corner br"></div>
+        <div class="tag" id="scanTag">Trước</div>
+        <div class="sparkles" id="sparkles"></div>
+      </div>
+
+      <div class="progress-wrap" id="progressWrap">
+        <div class="progress"><span id="progressBar"></span></div>
+        <p class="status" id="scanStatus"><span>Đang khởi động...</span><span>0%</span></p>
+      </div>
+
+      <div class="final hidden" id="final">
+        <p class="hint light">Xong. Đẹp hơn rồi đó, khỏi cảm ơn.</p>
+        <article class="letter">
+          <p class="kicker">Thư tòa soạn</p>
+          <h2 class="h-display sm">Gửi <em>Tâm Như,</em></h2>
+          <p>20 tuổi rồi. Bớt lầy.<br />Ăn nhiều, ngủ đủ, giàu nhanh.<br />Giàu rồi nhớ bao kèo.</p>
+          <p class="sign">— Ban biên tập <span>(a.k.a anh em)</span></p>
+        </article>
+        <button class="link-btn light" id="btnReplay">↺ Đọc lại từ đầu</button>
+      </div>
+      <div class="spacer"></div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
